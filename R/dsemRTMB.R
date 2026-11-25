@@ -78,11 +78,13 @@ function( sem,
   }
 
   # Build RAM
-  model = read_model( sem = sem,
-            times = as.numeric(time(tsdata)),
-            variables = colnames(tsdata),
-            covs = covs,
-            quiet = FALSE )
+  model = read_model(
+    sem = sem,
+    times = as.numeric(time(tsdata)),
+    variables = colnames(tsdata),
+    covs = covs,
+    quiet = FALSE
+  )
   #ram = make_matrices(
   #          beta_p = rnorm(nrow(model)),
   #          model = model,

@@ -55,10 +55,11 @@ function( parlist,
 
   # Build matrices
   ram = make_matrices(
-            beta_p = beta_z,
-            model = model,
-            times = as.numeric(time(y_tj)),
-            variables = colnames(y_tj) )
+    beta_p = beta_z,
+    model = model,
+    times = as.numeric(time(y_tj)),
+    variables = colnames(y_tj)
+  )
 
   # Assemble
   Rho_kk = AD(ram$P_kk)
