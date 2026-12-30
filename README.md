@@ -47,7 +47,7 @@ Thorson, J. T. (2026). Generalized graphical mixed models connect ecological the
 
 _For description of moderated DSEM and varying path coefficients_
 
-Thorson, J. T., & Kristensen, K. (In press). Ecological examples of nonstationarity, nonlinearity, and statistical interactions in dynamic structural equation models. Methods in Ecology and Evolution. https://ecoevorxiv.org/repository/view/11418/
+Thorson, J. T., & Kristensen, K. (2026). Ecological examples of nonstationarity, nonlinearity and statistical interactions in dynamic structural equation models. Methods in Ecology and Evolution, 17(8), 2510–2523. https://doi.org/10.1111/2041-210x.70334
 
 
 # NOAA Enterprise GitHub disclaimer
