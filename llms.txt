@@ -77,10 +77,10 @@ Ecology and Evolution, 17(4), 1290–1302.
 
 *For description of moderated DSEM and varying path coefficients*
 
-Thorson, J. T., & Kristensen, K. (In press). Ecological examples of
-nonstationarity, nonlinearity, and statistical interactions in dynamic
-structural equation models. Methods in Ecology and Evolution.
-<https://ecoevorxiv.org/repository/view/11418/>
+Thorson, J. T., & Kristensen, K. (2026). Ecological examples of
+nonstationarity, nonlinearity and statistical interactions in dynamic
+structural equation models. Methods in Ecology and Evolution, 17(8),
+2510–2523. <https://doi.org/10.1111/2041-210x.70334>
 
 This repository is a scientific product and is not official
 communication of the National Oceanic and Atmospheric Administration, or

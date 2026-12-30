@@ -180,4 +180,4 @@ ggraph(layout) +
 
 ![](random_slopes_files/figure-html/plot_graph-1.png)
 
-Runtime for this vignette: 4.01 secs
+Runtime for this vignette: 3.45 secs

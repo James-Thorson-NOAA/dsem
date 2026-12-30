@@ -213,4 +213,4 @@ ggraph(layout) +
 
 ![](nonlinear_files/figure-html/plot_graph-1.png)
 
-Runtime for this vignette: 2.6 secs
+Runtime for this vignette: 2.46 secs
